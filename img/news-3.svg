@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#90caf9"/>
+      <stop offset="1" stop-color="#1e88e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g3)"/>
+  <!-- Meja pelayanan -->
+  <rect x="0" y="330" width="800" height="170" fill="#e3f2fd"/>
+  <rect x="0" y="330" width="800" height="24" fill="#b0bec5"/>
+  <rect x="0" y="354" width="800" height="146" fill="#d7e6f7"/>
+  <!-- Petugas -->
+  <g>
+    <rect x="250" y="300" width="120" height="30" rx="6" fill="#f5f5f5"/>
+    <rect x="250" y="300" width="120" height="10" fill="#bdbdbd"/>
+    <circle cx="310" cy="275" r="22" fill="#f5cba7"/>
+    <rect x="286" y="258" width="48" height="16" rx="4" fill="#37474f"/>
+    <path d="M250 330 Q250 400 260 440 H360 Q370 400 370 330 Z" fill="#1565c0"/>
+    <circle cx="310" cy="268" r="3" fill="#333"/>
+    <circle cx="295" cy="280" r="2.5" fill="#333"/>
+    <circle cx="325" cy="280" r="2.5" fill="#333"/>
+  </g>
+  <!-- Warga -->
+  <g>
+    <circle cx="530" cy="285" r="22" fill="#e8a87c"/>
+    <path d="M500 440 Q505 350 530 330 Q555 350 560 440 Z" fill="#f48fb1"/>
+    <path d="M510 420 Q510 330 530 310 Q550 330 550 420 Z" fill="#ec407a"/>
+    <rect x="505" y="258" width="50" height="18" rx="4" fill="#f2c200"/>
+    <rect x="512" y="440" width="16" height="30" rx="4" fill="#37474f"/>
+    <rect x="532" y="440" width="16" height="30" rx="4" fill="#37474f"/>
+  </g>
+  <!-- Meja -->
+  <rect x="400" y="300" width="60" height="30" rx="4" fill="#8d6e63"/>
+  <rect x="412" y="300" width="36" height="6" fill="#a1887f"/>
+  <g fill="#e0e0e0">
+    <rect x="410" y="305" width="14" height="10"/>
+    <rect x="436" y="305" width="14" height="10"/>
+  </g>
+  <!-- Komputer -->
+  <rect x="420" y="305" width="20" height="14" rx="2" fill="#263238"/>
+  <rect x="424" y="319" width="12" height="3" fill="#455a64"/>
+  <rect x="424" y="305" width="2" height="2" fill="#4fc3f7"/>
+</svg>

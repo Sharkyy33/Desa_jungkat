@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="s1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6d365"/>
+      <stop offset="1" stop-color="#fda085"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#s1)"/>
+  <!-- Ibu dan balita -->
+  <g>
+    <circle cx="130" cy="150" r="30" fill="#f5cba7"/>
+    <path d="M95 210 Q100 175 130 170 Q160 175 165 210 L150 300 H110 Z" fill="#27ae60"/>
+    <rect x="105" y="130" width="50" height="18" rx="4" fill="#8d6e63"/>
+    <circle cx="175" cy="210" r="14" fill="#f5cba7"/>
+    <path d="M162 245 Q165 215 175 210 Q185 215 188 245 Q180 260 175 260 Z" fill="#2980b9"/>
+    <rect x="180" y="245" width="12" height="30" rx="4" fill="#8e44ad"/>
+    <rect x="162" y="245" width="12" height="30" rx="4" fill="#8e44ad"/>
+  </g>
+  <!-- Hati -->
+  <path d="M250 130 c0 22-18 34-18 34 s-18-12-18-34 c0-10 8-18 18-18 s18 8 18 18z" fill="#d7263d"/>
+  <!-- Timbangan -->
+  <g stroke="#5d4037" stroke-width="6" fill="none" stroke-linecap="round">
+    <line x1="40" y1="260" x2="180" y2="260"/>
+    <line x1="110" y1="170" x2="110" y2="260"/>
+    <path d="M60 210 L160 210"/>
+  </g>
+  <path d="M60 210 L50 200 L70 200 Z" fill="#5d4037"/>
+  <path d="M160 210 L150 200 L170 200 Z" fill="#5d4037"/>
+</svg>

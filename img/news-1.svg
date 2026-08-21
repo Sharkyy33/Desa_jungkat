@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8e063"/>
+      <stop offset="1" stop-color="#56ab2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g1)"/>
+  <g fill="#f1f8e9">
+    <circle cx="120" cy="120" r="40" opacity="0.6"/>
+    <circle cx="260" cy="90" r="55" opacity="0.5"/>
+    <circle cx="180" cy="200" r="35" opacity="0.6"/>
+  </g>
+  <!-- Sapu dan sekop -->
+  <g>
+    <rect x="330" y="150" width="12" height="220" rx="6" fill="#795548" transform="rotate(-15 336 260)"/>
+    <path d="M326 360 L340 360 L336 430 Z" fill="#d7b68e"/>
+    <rect x="470" y="180" width="120" height="14" rx="7" fill="#607d8b" transform="rotate(10 530 187)"/>
+    <rect x="525" y="170" width="14" height="160" fill="#795548"/>
+  </g>
+  <!-- Tong sampah pilah -->
+  <g>
+    <rect x="580" y="280" width="70" height="120" rx="8" fill="#2e7d32"/>
+    <rect x="580" y="280" width="70" height="20" rx="8" fill="#1b5e20"/>
+    <text x="615" y="360" text-anchor="middle" font-family="Arial" font-size="18" fill="#fff">ORGANIK</text>
+    <rect x="670" y="280" width="70" height="120" rx="8" fill="#1565c0"/>
+    <rect x="670" y="280" width="70" height="20" rx="8" fill="#0d47a1"/>
+    <text x="705" y="360" text-anchor="middle" font-family="Arial" font-size="16" fill="#fff">ANORGANIK</text>
+  </g>
+  <rect y="400" width="800" height="100" fill="#33691e"/>
+  <g fill="#1b5e20">
+    <path d="M80 420 Q110 380 140 420 Z"/>
+    <path d="M220 430 Q245 395 270 430 Z"/>
+    <path d="M380 415 Q410 375 440 415 Z"/>
+  </g>
+</svg>

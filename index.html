@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website Resmi Desa Jongkat - Portal informasi pemerintahan desa, berita, layanan publik, dan agenda kegiatan." data-i18n-meta-desc="home.meta.desc">
+  <title data-i18n-title="home.title">Website Resmi Desa Jongkat</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" id="skipLink">Lewati ke konten utama</a>
+
+  <!-- ===================== TOP BAR ===================== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <span class="topbar__item" data-set="alamat">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+          Jl Raya Jongkat, Desa Jongkat, Kec Jongkat, Kab Mempawah
+        </span>
+        <span class="topbar__item" data-set="telepon">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          0821-5567-8910
+        </span>
+      </div>
+      <div class="topbar__right">
+        <span class="weather" data-set="cuaca">
+          <svg viewBox="0 0 24 24"><path d="M6.34 6.34L4.93 4.93 3.51 6.34l1.41 1.41 1.42-1.41zm12.51 0l1.41-1.41-1.41-1.42-1.42 1.42 1.42 1.41zM13 3h-2v2h2V3zm7 8h-2v2h2v-2zm-16 0H2v2h2v-2zm3.66 8.66l1.41 1.41 1.42-1.41-1.42-1.42-1.41 1.41zm12.51 0l-1.41-1.41-1.42 1.42 1.42 1.41 1.41-1.42zM12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 8.5c-1.93 0-3.5-1.57-3.5-3.5S10.07 8.5 12 8.5s3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z"/></svg>
+          27&deg;C Berawan
+        </span>
+        <button class="topbar__a11y" type="button" aria-label="Alat Aksesibilitas" data-i18n-aria="nav.a11y.aria">
+          <svg viewBox="0 0 24 24"><path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/></svg>
+        </button>
+        <span class="lang-switch">
+          <a href="#" class="active">ID</a>
+          <a href="#">EN</a>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== HEADER / NAVBAR ===================== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="Beranda Portal Desa Jongkat">
+        <span class="brand__logo"><img src="img/logo.svg" alt="Logo Desa Jongkat"></span>
+        <span class="brand__text">
+          <span class="brand__title">PORTAL <span>DESA JONGKAT</span></span>
+          <span class="brand__sub" data-i18n="brand.sub">Kabupaten Mempawah</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navigasi utama" data-i18n-aria="nav.aria">
+        <div class="nav__item">
+          <a href="index.html" class="nav__link active">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            <span data-i18n="nav.home">Beranda</span>
+          </a>
+        </div>
+        <div class="nav__item">
+          <a href="profil.html" class="nav__link">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+            <span data-i18n="nav.about">Tentang</span>
+          </a>
+        </div>
+        <div class="nav__item has-dropdown">
+          <a href="layanan.html" class="nav__link">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"/></svg>
+            <span data-i18n="nav.services">Layanan</span>
+            <svg class="nav__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+          </a>
+          <div class="nav__dropdown">
+            <a href="layanan.html" data-i18n="nav.layanan.daftar">Daftar Layanan</a>
+            <a href="aduan.html" data-i18n="nav.layanan.aduan">Aduan Layanan</a>
+            <a href="index.html#sosialisasi" data-i18n="nav.layanan.sosialisasi">Sosialisasi</a>
+          </div>
+        </div>
+        <div class="nav__item">
+          <a href="berita.html" class="nav__link">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zM5 7h5v3H5V7zm14 10H5v-2h14v2zm0-4h-8v-2h8v2zm0-4h-5V7h5v2z"/></svg>
+            <span data-i18n="nav.news">Berita</span>
+          </a>
+        </div>
+        <div class="nav__item">
+          <a href="agenda.html" class="nav__link">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/></svg>
+            <span data-i18n="nav.agenda">Agenda</span>
+          </a>
+        </div>
+        <div class="nav__item">
+          <a href="index.html#kontak" class="nav__link">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <span data-i18n="nav.contact">Kontak</span>
+          </a>
+        </div>
+        <div class="nav__item has-dropdown">
+          <a href="#" class="nav__link">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg>
+            <span data-i18n="nav.sosmed">Media Sosial</span>
+            <svg class="nav__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+          </a>
+          <div class="nav__dropdown nav__dropdown--sosmed">
+            <a href="#" data-i18n="nav.sosmed.fb">Facebook</a>
+            <a href="#" data-i18n="nav.sosmed.yt">YouTube</a>
+            <a href="#" data-i18n="nav.sosmed.ig">Instagram</a>
+            <a href="#" data-i18n="nav.sosmed.x">X (Twitter)</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <button class="nav__search" type="button" aria-label="Cari" aria-expanded="false" data-i18n-aria="nav.search.aria">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        </button>
+        <a href="aduan.html" class="nav__cta" data-i18n="nav.complaint">Aduan Layanan</a>
+      </div>
+
+      <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" data-i18n-aria="nav.toggle.aria">&#9776;</button>
+    </div>
+    <div class="header__searchbar" id="headerSearchbar">
+      <form class="header__searchform" action="berita.html" method="get">
+        <input type="search" name="q" placeholder="Cari berita, agenda, layanan..." data-i18n-placeholder="nav.search.ph" data-i18n-aria="nav.search.aria" aria-label="Cari">
+        <button type="submit" aria-label="Cari" data-i18n-aria="nav.search.submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        </button>
+      </form>
+    </div>
+  </header>
+
+  <!-- ===================== HERO SLIDER ===================== -->
+  <section class="hero" aria-label="Sorotan utama" data-i18n-aria="hero.aria">
+    <div class="hero__slides" id="heroSlides">
+      <div class="hero__slide active">
+        <img src="https://images.pexels.com/photos/6532466/pexels-photo-6532466.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1000&fit=crop" alt="Suasana Desa Jongkat">
+        <div class="hero__content">
+          <span class="hero__tag">Selamat Datang</span>
+          <h1 class="hero__title">Website Resmi Desa Jongkat</h1>
+          <p class="hero__desc">Portal resmi Pemerintah Desa Jongkat untuk menyajikan informasi, layanan publik, dan agenda kegiatan desa secara transparan.</p>
+          <a href="index.html" class="hero__btn">Selengkapnya</a>
+        </div>
+      </div>
+      <div class="hero__slide">
+        <img src="https://images.pexels.com/photos/34538420/pexels-photo-34538420.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1000&fit=crop" alt="Panorama Desa Jongkat">
+        <div class="hero__content">
+          <span class="hero__tag">Pembangunan</span>
+          <h1 class="hero__title">Membangun Desa Menuju Kemandirian</h1>
+          <p class="hero__desc">Berbagai program pembangunan infrastruktur dan pemberdayaan masyarakat terus diupayakan Pemerintah Desa Jongkat.</p>
+          <a href="berita.html" class="hero__btn">Lihat Berita</a>
+        </div>
+      </div>
+      <div class="hero__slide">
+        <img src="https://images.pexels.com/photos/33661408/pexels-photo-33661408.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1000&fit=crop" alt="Kegiatan Masyarakat Desa">
+        <div class="hero__content">
+          <span class="hero__tag">Pelayanan</span>
+          <h1 class="hero__title">Layanan Administrasi Desa yang Mudah</h1>
+          <p class="hero__desc">Ajukan surat keterangan, KTP, dan layanan administrasi lainnya secara mudah dan cepat di kantor desa.</p>
+          <a href="layanan.html" class="hero__btn">Daftar Layanan</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__dots" id="heroDots" role="tablist" aria-label="Navigasi slide" data-i18n-aria="hero.dots.aria"></div>
+    <button class="hero__nav hero__nav--prev" id="heroPrev" aria-label="Slide sebelumnya" data-i18n-aria="hero.prev.aria">&#10094;</button>
+    <button class="hero__nav hero__nav--next" id="heroNext" aria-label="Slide berikutnya" data-i18n-aria="hero.next.aria">&#10095;</button>
+  </section>
+
+  <!-- ===================== FLOATING MENU ===================== -->
+  <aside class="floatmenu" aria-label="Menu layanan cepat" data-i18n-aria="float.aria">
+    <a class="floatmenu__item floatmenu__item--yellow" href="aduan.html">
+      <img src="img/icon-lapor.svg" alt=""> <span>LAPOR!</span>
+    </a>
+    <a class="floatmenu__item" href="#layanan">
+      <img src="img/icon-ppid.svg" alt=""> <span data-i18n="float.services">Layanan</span>
+    </a>
+    <a class="floatmenu__item" href="tel:112">
+      <img src="img/icon-112.svg" alt=""> <span>112</span>
+    </a>
+    <a class="floatmenu__item" href="https://wa.me/6282155678910">
+      <img src="img/icon-chat.svg" alt=""> <span data-i18n="float.chat">Chat</span>
+    </a>
+  </aside>
+
+  <!-- ===================== MAIN ===================== -->
+  <main id="main">
+
+    <!-- Etalase -->
+    <section class="section etalase-section" id="etalase">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="etalase.title">Etalase Desa Jongkat</h2>
+          <a href="layanan.html" class="section__more" data-i18n="etalase.seeAll">Lihat Semua &#8250;</a>
+        </div>
+        <div class="etalase-row">
+
+          <div class="element" data-etalase="pemerintahan">
+            <a href="profil.html" class="thumboverlay">
+              <div class="thumboverlay__inner">
+                <div class="thumboverlay__img"><img src="https://images.pexels.com/photos/8178061/pexels-photo-8178061.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pemerintahan Desa" loading="lazy"></div>
+                <div class="thumboverlay__title">Pemerintahan Desa</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="element" data-etalase="pendidikan">
+            <a href="berita.html" class="thumboverlay">
+              <div class="thumboverlay__inner">
+                <div class="thumboverlay__img"><img src="https://images.pexels.com/photos/35865718/pexels-photo-35865718.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pendidikan" loading="lazy"></div>
+                <div class="thumboverlay__title">Pendidikan</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="element" data-etalase="kesehatan">
+            <a href="layanan.html" class="thumboverlay">
+              <div class="thumboverlay__inner">
+                <div class="thumboverlay__img"><img src="https://images.pexels.com/photos/12193090/pexels-photo-12193090.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Kesehatan" loading="lazy"></div>
+                <div class="thumboverlay__title">Kesehatan</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="element" data-etalase="layanan-publik">
+            <a href="layanan.html" class="thumboverlay">
+              <div class="thumboverlay__inner">
+                <div class="thumboverlay__img"><img src="https://images.pexels.com/photos/6532466/pexels-photo-6532466.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Layanan Publik" loading="lazy"></div>
+                <div class="thumboverlay__title">Layanan Publik</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="element" data-etalase="keagamaan">
+            <a href="berita.html" class="thumboverlay">
+              <div class="thumboverlay__inner">
+                <div class="thumboverlay__img"><img src="https://images.pexels.com/photos/20739008/pexels-photo-20739008.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Keagamaan" loading="lazy"></div>
+                <div class="thumboverlay__title">Keagamaan</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="element" data-etalase="wisata">
+            <a href="profil.html" class="thumboverlay">
+              <div class="thumboverlay__inner">
+                <div class="thumboverlay__img"><img src="https://images.pexels.com/photos/29137616/pexels-photo-29137616.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Wisata Mangrove" loading="lazy"></div>
+                <div class="thumboverlay__title">Wisata Mangrove</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="element" data-etalase="umkm">
+            <a href="berita.html" class="thumboverlay">
+              <div class="thumboverlay__inner">
+                <div class="thumboverlay__img"><img src="https://images.pexels.com/photos/32081047/pexels-photo-32081047.jpeg?auto=compress&cs=tinysrgb&w=800" alt="UMKM dan Produk Unggulan" loading="lazy"></div>
+                <div class="thumboverlay__title">UMKM &amp; Produk Unggulan</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="element" data-etalase="pertanian">
+            <a href="berita.html" class="thumboverlay">
+              <div class="thumboverlay__inner">
+                <div class="thumboverlay__img"><img src="https://images.pexels.com/photos/31203928/pexels-photo-31203928.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pertanian dan Perikanan" loading="lazy"></div>
+                <div class="thumboverlay__title">Pertanian &amp; Perikanan</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="element" data-etalase="sosial">
+            <a href="berita.html" class="thumboverlay">
+              <div class="thumboverlay__inner">
+                <div class="thumboverlay__img"><img src="https://images.pexels.com/photos/30228874/pexels-photo-30228874.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Sosial dan Budaya" loading="lazy"></div>
+                <div class="thumboverlay__title">Sosial &amp; Budaya</div>
+              </div>
+            </a>
+          </div>
+
+          <div class="element" data-etalase="statistik">
+            <a href="index.html#layanan" class="thumboverlay">
+              <div class="thumboverlay__inner">
+                <div class="thumboverlay__img"><img src="https://images.pexels.com/photos/37876960/pexels-photo-37876960.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Statistik Penduduk" loading="lazy"></div>
+                <div class="thumboverlay__title">Statistik Penduduk</div>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="section" id="layanan">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="quick.title">Layanan &amp; Informasi</h2>
+          <a href="layanan.html" class="section__more" data-i18n="quick.seeAll">Lihat Semua &#8250;</a>
+        </div>
+        <div class="quickgrid" id="quickGrid" data-limit="10"></div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section--navy" style="padding:48px 0;">
+      <div class="container">
+        <div class="stats">
+          <div class="stat">
+            <div class="stat__num">3.847</div>
+            <div class="stat__label" data-i18n="stat.population">Jumlah Penduduk</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">1.241</div>
+            <div class="stat__label" data-i18n="stat.hh">Kepala Keluarga</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">16</div>
+            <div class="stat__label" data-i18n="stat.dusun">Dusun / RT</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">100%</div>
+            <div class="stat__label" data-i18n="stat.access">Akses Layanan</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Berita / Siaran -->
+    <section class="section" id="berita">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="news.title">Berita &amp; Kegiatan</h2>
+          <a href="berita.html" class="section__more" data-i18n="news.more">Selengkapnya &#8250;</a>
+        </div>
+        <div class="newsgrid" id="beritaGrid" data-limit="3"></div>
+      </div>
+    </section>
+
+    <!-- Layout: Agenda + Sosialisasi -->
+    <section class="section section--gray" id="agenda">
+      <div class="container layout">
+
+        <!-- Left: Agenda + Kalender -->
+        <div>
+          <div class="section__head">
+            <h2 class="section__title" data-i18n="agenda.title">Agenda &amp; Kalender Kegiatan</h2>
+            <a href="agenda.html" class="section__more" data-i18n="agenda.leader">Agenda Pimpinan &#8250;</a>
+          </div>
+
+          <div class="calendar-strip" id="calStrip" aria-label="Kalender minggu ini" data-i18n-aria="agenda.cal.aria"></div>
+
+          <div class="card" style="margin-top:24px;">
+            <div class="card__head">
+              <h3>
+                <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/></svg>
+                <span data-i18n="agenda.card.title">Agenda Kegiatan Desa</span>
+              </h3>
+              <a href="agenda.html" class="section__more" data-i18n="agenda.link">Lihat Semua</a>
+            </div>
+            <div class="card__body" id="agendaList" data-limit="5"></div>
+          </div>
+        </div>
+
+        <!-- Right: Sosialisasi -->
+        <aside id="sosialisasi">
+          <div class="section__head">
+            <h2 class="section__title" data-i18n="sos.title">Sosialisasi</h2>
+          </div>
+          <div class="sos-card">
+            <div class="sos-card__img"><img src="https://images.pexels.com/photos/11624848/pexels-photo-11624848.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Poster pengelolaan sampah" loading="lazy" data-i18n-alt="sos.alt1"></div>
+            <div class="sos-card__body">
+              <div class="sos-card__title" data-i18n="sos.title1">Gerakan Pilah Sampah dari Rumah</div>
+              <p class="sos-card__desc" data-i18n="sos.desc1">Ayo warga Jongkat, pilah sampah organik dan anorganik sebelum dibuang. Sampah kita tanggung jawab kita.</p>
+              <a href="#" class="sos-card__link" data-i18n="sos.link">Selengkapnya</a>
+            </div>
+          </div>
+          <div class="sos-card">
+            <div class="sos-card__img"><img src="https://images.pexels.com/photos/36363434/pexels-photo-36363434.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Poster pencegahan stunting" loading="lazy" data-i18n-alt="sos.alt2"></div>
+            <div class="sos-card__body">
+              <div class="sos-card__title" data-i18n="sos.title2">Cegah Stunting Sejak Dini</div>
+              <p class="sos-card__desc" data-i18n="sos.desc2">Rutin bawa balita ke posyandu dan penuhi gizi seimbang untuk mencegah stunting di Desa Jongkat.</p>
+              <a href="#" class="sos-card__link" data-i18n="sos.link">Selengkapnya</a>
+            </div>
+          </div>
+          <div class="sos-card">
+            <div class="sos-card__img"><img src="https://images.pexels.com/photos/35165529/pexels-photo-35165529.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Poster pelayanan cepat" loading="lazy" data-i18n-alt="sos.alt3"></div>
+            <div class="sos-card__body">
+              <div class="sos-card__title" data-i18n="sos.title3">Layanan Aspirasi dan Pengaduan</div>
+              <p class="sos-card__desc" data-i18n="sos.desc3">Sampaikan laporan dan aspirasi Anda kepada perangkat desa melalui layanan pengaduan online warga.</p>
+              <a href="#" class="sos-card__link" data-i18n="sos.link">Selengkapnya</a>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- Mini Dashboard -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="dash.title">Mini Dashboard</h2>
+        </div>
+        <div class="dashgrid">
+          <div class="dashcard">
+            <div class="dashcard__top">
+              <img src="https://images.pexels.com/photos/8178061/pexels-photo-8178061.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Kepala Keluarga" loading="lazy">
+              <div class="dashcard__icon">
+                <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+              </div>
+            </div>
+            <div class="dashcard__bottom">
+              <span data-i18n="dash.kk">Kepala Keluarga</span>
+            </div>
+          </div>
+          <div class="dashcard">
+            <div class="dashcard__top">
+              <img src="https://images.pexels.com/photos/37876960/pexels-photo-37876960.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pertumbuhan Penduduk" loading="lazy">
+              <div class="dashcard__icon">
+                <svg viewBox="0 0 24 24"><path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></svg>
+              </div>
+            </div>
+            <div class="dashcard__bottom">
+              <span data-i18n="dash.tumbuh">Pertumbuhan Penduduk</span>
+            </div>
+          </div>
+          <div class="dashcard">
+            <div class="dashcard__top">
+              <img src="https://images.pexels.com/photos/30228874/pexels-photo-30228874.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Jenis Kelamin" loading="lazy">
+              <div class="dashcard__icon">
+                <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+              </div>
+            </div>
+            <div class="dashcard__bottom">
+              <span data-i18n="dash.jk">Jenis Kelamin</span>
+            </div>
+          </div>
+          <div class="dashcard">
+            <div class="dashcard__top">
+              <img src="https://images.pexels.com/photos/20739008/pexels-photo-20739008.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Agama" loading="lazy">
+              <div class="dashcard__icon">
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+            </div>
+            <div class="dashcard__bottom">
+              <span data-i18n="dash.agama">Agama</span>
+            </div>
+          </div>
+          <div class="dashcard">
+            <div class="dashcard__top">
+              <img src="https://images.pexels.com/photos/12193090/pexels-photo-12193090.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Golongan Darah" loading="lazy">
+              <div class="dashcard__icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2s-7 8.5-7 13a7 7 0 0 0 14 0c0-4.5-7-13-7-13z"/></svg>
+              </div>
+            </div>
+            <div class="dashcard__bottom">
+              <span data-i18n="dash.goldar">Golongan Darah</span>
+            </div>
+          </div>
+          <div class="dashcard">
+            <div class="dashcard__top">
+              <img src="https://images.pexels.com/photos/35865718/pexels-photo-35865718.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pendidikan Terakhir" loading="lazy">
+              <div class="dashcard__icon">
+                <svg viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
+              </div>
+            </div>
+            <div class="dashcard__bottom">
+              <span data-i18n="dash.pendidikan">Pendidikan Terakhir</span>
+            </div>
+          </div>
+          <div class="dashcard">
+            <div class="dashcard__top">
+              <img src="https://images.pexels.com/photos/31203928/pexels-photo-31203928.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Jenis Pekerjaan" loading="lazy">
+              <div class="dashcard__icon">
+                <svg viewBox="0 0 24 24"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg>
+              </div>
+            </div>
+            <div class="dashcard__bottom">
+              <span data-i18n="dash.pekerjaan">Jenis Pekerjaan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Peta Interaktif Mempawah -->
+    <section class="section section--gray" id="peta">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="peta.title">Peta Interaktif Kabupaten Mempawah</h2>
+        </div>
+
+        <!-- Strip statistik wilayah -->
+        <div class="peta-stats" id="petaStats"></div>
+
+        <div class="peta">
+          <div class="peta__mapcard">
+            <div class="peta__maphead">
+              <div class="peta__maphead-icon">
+                <svg viewBox="0 0 24 24"><path d="M20.5 3l-.16.03L15 5.1 9 3 3.36 4.9c-.21.07-.36.25-.36.48V20.5c0 .28.22.5.5.5l.16-.03L9 18.9l6 2.1 5.64-1.9c.21-.07.36-.25.36-.48V3.5c0-.28-.22-.5-.5-.5zM15 19l-6-2.11V5l6 2.11V19z"/></svg>
+              </div>
+              <div class="peta__maphead-text">
+                <p class="peta__maphead-label" data-i18n="peta.region.label">Keseluruhan Wilayah</p>
+                <p class="peta__maphead-name" data-i18n="peta.region.name">Kabupaten Mempawah</p>
+                <p class="peta__maphead-sub" data-i18n="peta.region.sub">9 Kecamatan &middot; 60 Desa</p>
+              </div>
+            </div>
+            <div class="peta__map" id="petaMap" role="group" data-i18n-aria="peta.aria"></div>
+            <p class="peta__maptext" data-i18n="peta.desc">Peta interaktif ini memvisualisasikan persebaran penduduk di 9 kecamatan di Kabupaten Mempawah, Kalimantan Barat. Klik setiap wilayah kecamatan untuk melihat rincian demografi: jumlah penduduk, kepadatan, rasio gender, usia produktif, dan pertumbuhan populasi.</p>
+          </div>
+
+          <div class="peta__panel" id="petaPanel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profil / CTA Banner -->
+    <section class="section section--gray" id="profil">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <div class="cta-banner__title" data-i18n="cta.title">Tentang Desa Jongkat</div>
+            <p class="cta-banner__desc" data-i18n="cta.desc">Desa Jongkat terletak di Kecamatan Jongkat, Kabupaten Mempawah, Provinsi Kalimantan Barat. Mayoritas penduduk bermata pencaharian sebagai nelayan, petani, dan pengolah hasil perikanan. Desa ini dikenal dengan potensi alam kawasan mangrove dan sentra usaha olahan ikan.</p>
+          </div>
+          <a href="profil.html" class="cta-banner__btn" data-i18n="cta.btn">Profil Lengkap</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="kontak">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <div class="footer__brand">
+            <img src="img/logo.svg" alt="Logo Desa Jongkat">
+            <h3 data-i18n-html="footer.brand">Pemerintah Desa <span>Jongkat</span></h3>
+          </div>
+          <p class="footer__about" data-set="footer.tentang">Website resmi Pemerintah Desa Jongkat menyajikan informasi pelayanan publik, berita kegiatan, dan data kependudukan secara transparan dan akuntabel.</p>
+          <ul class="footer__contact">
+<li data-set="footer.alamat">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Jl Raya Jongkat, Desa Jongkat, Kec Jongkat, Kab Mempawah, Kalimantan Barat
+            </li>
+            <li data-set="footer.telepon">
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              (0561) 760-XXXX
+            </li>
+            <li data-set="footer.email">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              info@desajongkat.go.id
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title" data-i18n="footer.title.menu">Menu</h4>
+          <ul class="footer__links">
+            <li><a href="index.html" data-i18n="footer.link.home">Beranda</a></li>
+            <li><a href="profil.html" data-i18n="footer.link.profile">Profil Desa</a></li>
+            <li><a href="layanan.html" data-i18n="footer.link.services">Layanan</a></li>
+            <li><a href="berita.html" data-i18n="footer.link.news">Berita</a></li>
+            <li><a href="agenda.html" data-i18n="footer.link.agenda">Agenda</a></li>
+            <li><a href="#" data-i18n="footer.link.budget">Transparansi Anggaran</a></li>
+            <li><a href="layanan.html" data-i18n="footer.link.complaint">Pengaduan Layanan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title" data-i18n="footer.title.contact">Hubungi Kami</h4>
+          <div class="footer__socmed">
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M13 10h3l-1 4h-2v8h-4v-8H7v-4h2v-2.5C9 4.7 11 3 13.5 3H17v4h-2.5c-.8 0-1.5.7-1.5 1.5V10z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.9.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.9.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.9-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.9-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.7a6.1 6.1 0 100 12.2 6.1 6.1 0 000-12.2zm0 10a3.9 3.9 0 110-7.8 3.9 3.9 0 010 7.8zm6.4-10.2a1.4 1.4 0 11-2.8 0 1.4 1.4 0 012.8 0z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg viewBox="0 0 24 24"><path d="M23 12s0-3.9-.5-5.6c-.3-1-1-1.7-2-2C18.8 4 12 4 12 4s-6.8 0-8.5.4c-1 .3-1.7 1-2 2C1 8.1 1 12 1 12s0 3.9.5 5.6c.3 1 1 1.7 2 2 1.7.4 8.5.4 8.5.4s6.8 0 8.5-.4c1-.3 1.7-1 2-2 .5-1.7.5-5.6.5-5.6zM9.8 15.5V8.5l6 3.5-6 3.5z"/></svg>
+            </a>
+            <a href="#" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24"><path d="M17.5 14.4l-2-1c-.2-.1-.4-.1-.6.1l-.8.8c-.1.1-.3.2-.5.1-1-.5-2.6-1.8-3.4-3.6-.1-.2 0-.4.1-.5l.7-.7c.1-.1.1-.3.1-.5l-1-2c-.2-.4-.5-.3-.7-.2h-.6c-.3 0-.7.1-1 .3-.7.6-1.3 1.6-.8 3.1.7 1.9 2.5 4 4.5 5.3 1.3.8 2.9 1.3 4.2 1.3 1 0 1.7-.4 2.2-.9.4-.5.6-1.1.6-1.5 0-.2-.1-.4-.3-.5zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+            </a>
+          </div>
+          <p style="font-size:13.5px;color:#aebfcf;" data-set="footer.hours">Senin - Jumat : 08.00 - 16.00 WIB<br>Sabtu : 09.00 - 12.00 WIB</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span data-set="footer.copyright">&copy; 2026 Pemerintah Desa Jongkat. Seluruh hak cipta dilindungi.</span>
+        <a href="admin/" data-i18n="footer.admin">Login Admin</a>
+        <span data-i18n-html="footer.credit">Dikembangkan oleh <a href="#">Diskominfo Kab. Mempawah</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MODAL POPUP ===================== -->
+  <div class="modal-overlay" id="popupModal" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+    <div class="modal" style="position:relative;">
+      <button class="modal__close" id="popupClose" aria-label="Tutup" data-i18n-aria="close.aria">&#10005;</button>
+      <img class="modal__img" src="https://images.pexels.com/photos/24786271/pexels-photo-24786271.jpeg?auto=compress&cs=tinysrgb&w=1200&h=700&fit=crop" alt="Informasi pengumuman desa" data-i18n-alt="popup.alt">
+      <div class="modal__body">
+        <h3 class="modal__title" id="popupTitle" data-i18n="popup.title">Pendataan Penduduk 2026</h3>
+        <p class="modal__text" data-i18n="popup.text">Dalam rangka pemutakhiran data kependudukan, seluruh warga Desa Jongkat dimohon membawa kartu keluarga ke kantor desa paling lambat 30 September 2026.</p>
+        <button class="modal__btn" id="popupOk" data-i18n="popup.ok">Siap, Terima kasih</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== MODAL FEEDBACK ===================== -->
+  <div class="modal-overlay" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
+    <div class="modal" style="position:relative;">
+      <button class="modal__close" id="feedbackClose" aria-label="Tutup" data-i18n-aria="close.aria">&#10005;</button>
+      <div class="modal__body">
+        <h3 class="modal__title" id="feedbackTitle" data-i18n="fb.title">Berikan Masukan</h3>
+        <p class="modal__text" data-i18n="fb.text">Seberapa puas Anda dengan Website Desa Jongkat?</p>
+        <div class="feedback-group">
+          <div class="rating" id="rating" aria-label="Pilih tingkat kepuasan" data-i18n-aria="fb.rating.aria">
+            <button type="button" data-value="1" aria-label="Sangat tidak puas" data-i18n-aria="fb.rating.1">&#128530;</button>
+            <button type="button" data-value="2" aria-label="Tidak puas" data-i18n-aria="fb.rating.2">&#128528;</button>
+            <button type="button" data-value="3" aria-label="Netral" data-i18n-aria="fb.rating.3">&#128578;</button>
+            <button type="button" data-value="4" aria-label="Puas" data-i18n-aria="fb.rating.4">&#128516;</button>
+            <button type="button" data-value="5" aria-label="Sangat puas" data-i18n-aria="fb.rating.5">&#128525;</button>
+          </div>
+        </div>
+        <div class="feedback-group">
+          <label for="fbCategory" data-i18n="fb.cat.label">Kategori Masukan</label>
+          <select id="fbCategory">
+            <option value="" data-i18n="fb.cat.placeholder">-- Pilih Kategori --</option>
+            <option data-i18n="fb.cat.1">Informasi &amp; Berita</option>
+            <option data-i18n="fb.cat.2">Layanan Publik</option>
+            <option data-i18n="fb.cat.3">Tampilan Website</option>
+            <option data-i18n="fb.cat.4">Fitur Baru</option>
+            <option data-i18n="fb.cat.5">Lainnya</option>
+          </select>
+        </div>
+        <div class="feedback-group">
+          <label for="fbMessage" data-i18n="fb.msg.label">Kritik dan Saran</label>
+          <textarea id="fbMessage" placeholder="Tuliskan kritik dan saran Anda..." data-i18n-placeholder="fb.msg.placeholder"></textarea>
+        </div>
+        <button class="modal__btn" id="feedbackSubmit" data-i18n="fb.submit">Kirim Masukan</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== FEEDBACK FAB & BACK TO TOP ===================== -->
+  <button class="backtop" id="backtop" aria-label="Kembali ke atas" data-i18n-aria="backtop.aria">&#9650;</button>
+
+  <!-- Feedback floating button -->
+  <button id="feedbackFab"
+    style="position:fixed;right:0;bottom:224px;z-index:940;background:var(--yellow);color:var(--navy);border:none;border-radius:8px 0 0 8px;padding:12px 14px;font-weight:700;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2);font-size:14px;"
+    aria-label="Buka form masukan" data-i18n-aria="fab.aria">Berikan Masukan</button>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/konten.js"></script>
+  <script src="js/pengaturan.js"></script>
+</body>
+</html>

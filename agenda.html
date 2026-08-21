@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agenda dan kalender kegiatan Desa Jongkat - jadwal kegiatan, rapat, dan agenda kegiatan desa." data-i18n-meta-desc="agenda.page.sub">
+  <title data-i18n-title="agenda.page.title">Agenda &amp; Kalender Kegiatan - Desa Jongkat</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" id="skipLink">Lewati ke konten utama</a>
+
+  <!-- ===================== TOP BAR ===================== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <span class="topbar__item" data-set="alamat">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Jl Raya Jongkat, Desa Jongkat, Kec Jongkat, Kab Mempawah
+        </span>
+        <span class="topbar__item" data-set="telepon">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          0821-5567-8910
+        </span>
+      </div>
+      <div class="topbar__right">
+        <span class="weather" data-set="cuaca">
+          <svg viewBox="0 0 24 24"><path d="M6.34 6.34L4.93 4.93 3.51 6.34l1.41 1.41 1.42-1.41zm12.51 0l1.41-1.41-1.41-1.42-1.42 1.42 1.42 1.41zM13 3h-2v2h2V3zm7 8h-2v2h2v-2zm-16 0H2v2h2v-2zm3.66 8.66l1.41 1.41 1.42-1.41-1.42-1.42-1.41 1.41zm12.51 0l-1.41-1.41-1.42 1.42 1.42 1.41 1.41-1.42zM12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 8.5c-1.93 0-3.5-1.57-3.5-3.5S10.07 8.5 12 8.5s3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z"/></svg>
+          27&deg;C Berawan
+        </span>
+        <button class="topbar__a11y" type="button" aria-label="Alat Aksesibilitas" data-i18n-aria="nav.a11y.aria">
+          <svg viewBox="0 0 24 24"><path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/></svg>
+        </button>
+        <span class="lang-switch">
+          <a href="#" class="active">ID</a>
+          <a href="#">EN</a>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== HEADER / NAVBAR ===================== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="Beranda Portal Desa Jongkat">
+        <span class="brand__logo"><img src="img/logo.svg" alt="Logo Desa Jongkat"></span>
+        <span class="brand__text">
+          <span class="brand__title">PORTAL <span>DESA JONGKAT</span></span>
+          <span class="brand__sub" data-i18n="brand.sub">Kabupaten Mempawah</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navigasi utama" data-i18n-aria="nav.aria">
+        <div class="nav__item">
+          <a href="index.html" class="nav__link">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            <span data-i18n="nav.home">Beranda</span>
+          </a>
+        </div>
+        <div class="nav__item">
+          <a href="profil.html" class="nav__link">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+            <span data-i18n="nav.about">Tentang</span>
+          </a>
+        </div>
+        <div class="nav__item has-dropdown">
+          <a href="layanan.html" class="nav__link">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"/></svg>
+            <span data-i18n="nav.services">Layanan</span>
+            <svg class="nav__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+          </a>
+          <div class="nav__dropdown">
+            <a href="layanan.html" data-i18n="nav.layanan.daftar">Daftar Layanan</a>
+            <a href="aduan.html" data-i18n="nav.layanan.aduan">Aduan Layanan</a>
+            <a href="index.html#sosialisasi" data-i18n="nav.layanan.sosialisasi">Sosialisasi</a>
+          </div>
+        </div>
+        <div class="nav__item">
+          <a href="berita.html" class="nav__link">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zM5 7h5v3H5V7zm14 10H5v-2h14v2zm0-4h-8v-2h8v2zm0-4h-5V7h5v2z"/></svg>
+            <span data-i18n="nav.news">Berita</span>
+          </a>
+        </div>
+        <div class="nav__item">
+          <a href="agenda.html" class="nav__link active">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/></svg>
+            <span data-i18n="nav.agenda">Agenda</span>
+          </a>
+        </div>
+        <div class="nav__item">
+          <a href="index.html#kontak" class="nav__link">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <span data-i18n="nav.contact">Kontak</span>
+          </a>
+        </div>
+        <div class="nav__item has-dropdown">
+          <a href="#" class="nav__link">
+            <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg>
+            <span data-i18n="nav.sosmed">Media Sosial</span>
+            <svg class="nav__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg>
+          </a>
+          <div class="nav__dropdown nav__dropdown--sosmed">
+            <a href="#" data-i18n="nav.sosmed.fb">Facebook</a>
+            <a href="#" data-i18n="nav.sosmed.yt">YouTube</a>
+            <a href="#" data-i18n="nav.sosmed.ig">Instagram</a>
+            <a href="#" data-i18n="nav.sosmed.x">X (Twitter)</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <button class="nav__search" type="button" aria-label="Cari" aria-expanded="false" data-i18n-aria="nav.search.aria">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        </button>
+        <a href="aduan.html" class="nav__cta" data-i18n="nav.complaint">Aduan Layanan</a>
+      </div>
+
+      <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" data-i18n-aria="nav.toggle.aria">&#9776;</button>
+    </div>
+    <div class="header__searchbar" id="headerSearchbar">
+      <form class="header__searchform" action="berita.html" method="get">
+        <input type="search" name="q" placeholder="Cari berita, agenda, layanan..." data-i18n-placeholder="nav.search.ph" data-i18n-aria="nav.search.aria" aria-label="Cari">
+        <button type="submit" aria-label="Cari" data-i18n-aria="nav.search.submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        </button>
+      </form>
+    </div>
+  </header>
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <section class="page-hero">
+    <div class="container">
+      <h1 class="page-hero__title" data-i18n="agenda.page.title">Agenda &amp; Kalender Kegiatan</h1>
+      <p class="page-hero__sub" data-i18n="agenda.page.sub">Jadwal kegiatan, rapat, dan agenda kegiatan Desa Jongkat</p>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" data-i18n="nav.home">Beranda</a> <span class="sep">/</span> <span data-i18n="nav.agenda">Agenda</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ===================== FLOATING MENU ===================== -->
+  <aside class="floatmenu" aria-label="Menu layanan cepat" data-i18n-aria="float.aria">
+    <a class="floatmenu__item floatmenu__item--yellow" href="aduan.html">
+      <img src="img/icon-lapor.svg" alt=""> <span>LAPOR!</span>
+    </a>
+    <a class="floatmenu__item" href="layanan.html">
+      <img src="img/icon-ppid.svg" alt=""> <span data-i18n="float.services">Layanan</span>
+    </a>
+    <a class="floatmenu__item" href="tel:112">
+      <img src="img/icon-112.svg" alt=""> <span>112</span>
+    </a>
+    <a class="floatmenu__item" href="https://wa.me/6282155678910">
+      <img src="img/icon-chat.svg" alt=""> <span data-i18n="float.chat">Chat</span>
+    </a>
+  </aside>
+
+  <!-- ===================== MAIN ===================== -->
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="layout">
+
+          <!-- Kalender + Agenda hari -->
+          <div>
+            <div class="card">
+              <div class="card__head">
+                <h3>
+                  <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/></svg>
+                  <span data-i18n="agenda.kal.title">Kalender Kegiatan</span>
+                </h3>
+              </div>
+              <div class="card__body">
+                <div class="kalender__head">
+                  <button class="kalender__nav" id="kalenderPrev" type="button" aria-label="Bulan sebelumnya" data-i18n-aria="agenda.nav.prev">&#10094;</button>
+                  <h2 class="kalender__title" id="kalenderTitle"></h2>
+                  <button class="kalender__nav" id="kalenderNext" type="button" aria-label="Bulan berikutnya" data-i18n-aria="agenda.nav.next">&#10095;</button>
+                </div>
+                <div class="kalender" id="kalender"></div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card__head">
+                <h3>
+                  <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/></svg>
+                  <span data-i18n="agenda.list.title">Agenda Kegiatan</span>
+                </h3>
+              </div>
+              <div class="card__body" id="agendaHari"></div>
+            </div>
+          </div>
+
+          <!-- Sidebar: Agenda terdekat -->
+          <aside>
+            <div class="card">
+              <div class="card__head">
+                <h3>
+                  <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/></svg>
+                  <span data-i18n="nl.agenda">Agenda Terdekat</span>
+                </h3>
+              </div>
+              <div class="card__body" id="agendaList" data-limit="5"></div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="kontak">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <div class="footer__brand">
+            <img src="img/logo.svg" alt="Logo Desa Jongkat">
+            <h3 data-i18n-html="footer.brand">Pemerintah Desa <span>Jongkat</span></h3>
+          </div>
+          <p class="footer__about" data-set="footer.tentang">Website resmi Pemerintah Desa Jongkat menyajikan informasi pelayanan publik, berita kegiatan, dan data kependudukan secara transparan dan akuntabel.</p>
+          <ul class="footer__contact">
+<li data-set="footer.alamat">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Jl Raya Jongkat, Desa Jongkat, Kec Jongkat, Kab Mempawah, Kalimantan Barat
+            </li>
+            <li data-set="footer.telepon">
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              (0561) 760-XXXX
+            </li>
+            <li data-set="footer.email">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              info@desajongkat.go.id
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title" data-i18n="footer.title.menu">Menu</h4>
+          <ul class="footer__links">
+            <li><a href="index.html" data-i18n="footer.link.home">Beranda</a></li>
+            <li><a href="profil.html" data-i18n="footer.link.profile">Profil Desa</a></li>
+            <li><a href="layanan.html" data-i18n="footer.link.services">Layanan</a></li>
+            <li><a href="berita.html" data-i18n="footer.link.news">Berita</a></li>
+            <li><a href="agenda.html" data-i18n="footer.link.agenda">Agenda</a></li>
+            <li><a href="#" data-i18n="footer.link.budget">Transparansi Anggaran</a></li>
+            <li><a href="layanan.html" data-i18n="footer.link.complaint">Pengaduan Layanan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title" data-i18n="footer.title.contact">Hubungi Kami</h4>
+          <div class="footer__socmed">
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M13 10h3l-1 4h-2v8h-4v-8H7v-4h2v-2.5C9 4.7 11 3 13.5 3H17v4h-2.5c-.8 0-1.5.7-1.5 1.5V10z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.9.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.9.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.9-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.9-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.7a6.1 6.1 0 100 12.2 6.1 6.1 0 000-12.2zm0 10a3.9 3.9 0 110-7.8 3.9 3.9 0 010 7.8zm6.4-10.2a1.4 1.4 0 11-2.8 0 1.4 1.4 0 012.8 0z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg viewBox="0 0 24 24"><path d="M23 12s0-3.9-.5-5.6c-.3-1-1-1.7-2-2C18.8 4 12 4 12 4s-6.8 0-8.5.4c-1 .3-1.7 1-2 2C1 8.1 1 12 1 12s0 3.9.5 5.6c.3 1 1 1.7 2 2 1.7.4 8.5.4 8.5.4s6.8 0 8.5-.4c1-.3 1.7-1 2-2 .5-1.7.5-5.6.5-5.6zM9.8 15.5V8.5l6 3.5-6 3.5z"/></svg>
+            </a>
+            <a href="#" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24"><path d="M17.5 14.4l-2-1c-.2-.1-.4-.1-.6.1l-.8.8c-.1.1-.3.2-.5.1-1-.5-2.6-1.8-3.4-3.6-.1-.2 0-.4.1-.5l.7-.7c.1-.1.1-.3.1-.5l-1-2c-.2-.4-.5-.3-.7-.2h-.6c-.3 0-.7.1-1 .3-.7.6-1.3 1.6-.8 3.1.7 1.9 2.5 4 4.5 5.3 1.3.8 2.9 1.3 4.2 1.3 1 0 1.7-.4 2.2-.9.4-.5.6-1.1.6-1.5 0-.2-.1-.4-.3-.5zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+            </a>
+          </div>
+          <p style="font-size:13.5px;color:#aebfcf;" data-set="footer.hours">Senin - Jumat : 08.00 - 16.00 WIB<br>Sabtu : 09.00 - 12.00 WIB</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span data-set="footer.copyright">&copy; 2026 Pemerintah Desa Jongkat. Seluruh hak cipta dilindungi.</span>
+        <a href="admin/" data-i18n="footer.admin">Login Admin</a>
+        <span data-i18n-html="footer.credit">Dikembangkan oleh <a href="#">Diskominfo Kab. Mempawah</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="backtop" id="backtop" aria-label="Kembali ke atas" data-i18n-aria="backtop.aria">&#9650;</button>
+  <button id="feedbackFab"
+    style="position:fixed;right:0;bottom:224px;z-index:940;background:var(--yellow);color:var(--navy);border:none;border-radius:8px 0 0 8px;padding:12px 14px;font-weight:700;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2);font-size:14px;"
+    aria-label="Buka form masukan" data-i18n-aria="fab.aria">Berikan Masukan</button>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/konten.js"></script>
+  <script src="js/pengaturan.js"></script>
+</body>
+</html>

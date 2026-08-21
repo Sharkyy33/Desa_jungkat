@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2c200"/>
+      <stop offset="1" stop-color="#ffd630"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#bg)" stroke="#04396b" stroke-width="3"/>
+  <g fill="#04396b">
+    <!-- Rumah / bangunan balai desa -->
+    <path d="M60 30 L86 50 V78 H72 V60 H48 V78 H34 V50 Z"/>
+    <rect x="54" y="30" width="6" height="6" fill="#04396b"/>
+  </g>
+  <circle cx="60" cy="60" r="20" fill="none" stroke="#04396b" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="6" fill="#04396b"/>
+</svg>

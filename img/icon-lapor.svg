@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="14" fill="#d7263d"/>
+  <g fill="#fff">
+    <circle cx="60" cy="48" r="16"/>
+    <path d="M60 38 c6 0 10 4 10 10 s-4 10-10 10 -10-4-10-10 4-10 10-10z"/>
+    <path d="M60 54 c-14 0-24 8-24 20 v6 h48 v-6 c0-12-10-20-24-20z"/>
+  </g>
+  <text x="60" y="104" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#fff">LAPOR</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bdc3c7"/>
+      <stop offset="1" stop-color="#7f8c8d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g2)"/>
+  <!-- Jalan -->
+  <rect x="0" y="230" width="800" height="120" fill="#37474f"/>
+  <g stroke="#fbc531" stroke-width="4" stroke-dasharray="30 25">
+    <line x1="0" y1="290" x2="800" y2="290"/>
+  </g>
+  <!-- Roller / alat berat -->
+  <g>
+    <rect x="180" y="200" width="200" height="60" rx="10" fill="#f2c200"/>
+    <rect x="380" y="220" width="50" height="40" rx="5" fill="#e0a800"/>
+    <circle cx="210" cy="285" r="28" fill="#263238"/>
+    <circle cx="210" cy="285" r="10" fill="#f2c200"/>
+    <circle cx="330" cy="285" r="28" fill="#263238"/>
+    <circle cx="330" cy="285" r="10" fill="#f2c200"/>
+    <rect x="150" y="210" width="60" height="12" rx="6" fill="#263238"/>
+  </g>
+  <!-- Konstruksi -->
+  <g>
+    <rect x="560" y="150" width="140" height="100" fill="#cfd8dc"/>
+    <polygon points="550,150 630,90 710,150" fill="#d7263d"/>
+    <rect x="595" y="175" width="20" height="20" fill="#90caf9"/>
+    <rect x="645" y="175" width="20" height="20" fill="#90caf9"/>
+    <rect x="560" y="150" width="140" height="10" fill="#b0bec5"/>
+  </g>
+  <g fill="#546e7a">
+    <path d="M200 380 L240 380 L230 450 L210 450 Z"/>
+    <path d="M500 380 L540 380 L530 450 L510 450 Z"/>
+  </g>
+</svg>
